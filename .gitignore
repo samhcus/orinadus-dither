@@ -1,0 +1,7 @@
+node_modules/
+dist/
+demo-dist/
+*.tgz
+playwright-report/
+test-results/
+.env*

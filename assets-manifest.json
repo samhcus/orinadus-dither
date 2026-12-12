@@ -1,0 +1,19 @@
+{
+  "assets": [
+    {
+      "path": "public/brand/orinadus-left-source.png",
+      "sha256": "ed7a6394bddf7f3aa26bb9c14201ac19af3d208a6bbfd9784f0f1616429d499e",
+      "bytes": 217144
+    },
+    {
+      "path": "public/brand/orinadus-right-source.png",
+      "sha256": "201a8d8026f192e6bad4cb509fb223dfb6ca665002be43fd1a1b09416d6c1b11",
+      "bytes": 225089
+    },
+    {
+      "path": "public/brand/orinadus.png",
+      "sha256": "abdbf248706b43e51265e933edc6d122669a6f9a56ee9ae6bd14846dd23f937d",
+      "bytes": 18178
+    }
+  ]
+}
